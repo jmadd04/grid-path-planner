@@ -11,4 +11,4 @@ def plot_grid(grid, start, goal):
 
     color_map = colors.ListedColormap(['white', 'black', 'red', 'green'])
     plt.imshow(display, cmap=color_map, vmin=0, vmax=3)
-    plt.show()
+    # plt.show()        when plotting the shortest path for the user we dont want it to plot before we calculate the shortest path.
