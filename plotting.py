@@ -2,8 +2,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib import colors
 
-import grid as gr
-
 
 def plot_grid(grid, start, goal):
     display = np.array(grid)
