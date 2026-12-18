@@ -21,7 +21,8 @@ def bfs(grid, start, goal):
                 parent[neighbor] = curr
                 q.append(neighbor)
 
-    return None         # if we break out of the loop that means goal was never reached, and we can return None because there is no path
+    return 0         # if we break out of the loop that means goal was never reached, and we can return 0 because there is no path
+                     # Will have to figure out a better value here....
 
 def path_len(parent_dict, start, goal):
     curr = goal
