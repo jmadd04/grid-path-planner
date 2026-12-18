@@ -1,4 +1,5 @@
 DIRECTIONS = [(1, 0), (-1, 0), (0, 1), (0, -1)]   # (change in row, change in column)
+WALL = 1
 
 def neighbors(grid, cell):
     '''This function takes as input the grid and a current cell location
@@ -11,7 +12,7 @@ def neighbors(grid, cell):
     for (d_row, d_col) in DIRECTIONS:
         new_row = cell[0] + d_row
         new_col = cell[1] + d_col
-        if in_bounds(grid, (new_row, new_col)) and grid[new_row][new_col] == 0:
+        if in_bounds(grid, (new_row, new_col)) and grid[new_row][new_col] != WALL:
             valid_cells.append((new_row, new_col))
     return valid_cells
 
