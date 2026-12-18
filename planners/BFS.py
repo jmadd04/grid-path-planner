@@ -4,6 +4,10 @@ import neighbors
 
 
 def bfs(grid, start, goal):
+
+    if (start == goal):
+        return 0        # we dont need to loop through if the start is the goal
+
     q = deque()         # Python queue with no max size
     parent = {}        # The dictionary of visited nodes storing their parent node
 
@@ -21,8 +25,7 @@ def bfs(grid, start, goal):
                 parent[neighbor] = curr
                 q.append(neighbor)
 
-    return 0         # if we break out of the loop that means goal was never reached, and we can return 0 because there is no path
-                     # Will have to figure out a better value here....
+    return -1         # if we break out of the loop that means goal was never reached, and we can return -1 because there is no path
 
 def path_len(parent_dict, start, goal):
     curr = goal
