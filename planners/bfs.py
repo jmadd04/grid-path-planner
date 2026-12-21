@@ -1,6 +1,6 @@
 from collections import deque
 
-import neighbors
+from grid_module import in_bounds, is_walkable, neighbors, validation
 
 
 def bfs(grid, start, goal):
@@ -16,7 +16,7 @@ def bfs(grid, start, goal):
 
     while (len(q) != 0):
         curr = q.popleft()  # dequeue the next element in the queue
-        n = neighbors.neighbors(grid, curr)     # check the neighbors of the cell curr
+        n = neighbors(grid, curr)     # check the neighbors of the cell curr
         for neighbor in n:                      # for every (valid) neighbor of the current cell
             if neighbor == goal:                # if the neighbor is the goal we can return early
                 parent[neighbor] = curr
