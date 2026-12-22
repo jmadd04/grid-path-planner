@@ -14,8 +14,21 @@ def is_walkable(grid, cell):
 
     return in_bounds(grid, cell) and grid[cell[0]][cell[1]] != WALL
 
-def validation():
-    pass
+def validate_endpoints(grid, start, goal):
+    """validate_endpoints takes as input the 2D grid array and the start and goal cell locations (row, col)
+    and raises a value error if the start or goal is outside the boundaries of the grid or if the start or goal
+    is not walkable (is a wall)"""
+
+    if not in_bounds(grid, start):
+        raise ValueError(f"start {start} is not within the bounds of the {len(grid)} rows x{len(grid[0])} cols grid.")
+    if not is_walkable(grid, start):
+        raise ValueError(f"start {start} is not walkable, i.e. located on a wall.")
+
+    if not in_bounds(grid, goal):
+        raise ValueError(f"goal {goal} is not within the bounds of the {len(grid)} rows x{len(grid[0])} cols grid.")
+    if not is_walkable(grid, goal):
+        raise ValueError(f"goal {goal} is not walkable, i.e. located on a wall.")
+
 
 def neighbors(grid, cell):
     '''This function takes as input the grid and a current cell location
