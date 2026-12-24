@@ -8,7 +8,7 @@ def draw_map(ax, weights, start, goal):
 
     display = np.array(weights, dtype=float)
 
-    terrain_cmap = cm.Blues.copy()
+    terrain_cmap = cm.Oranges.copy()
     terrain_cmap.set_bad(color='black')
     terrain_img = ax.imshow(display, cmap=terrain_cmap, vmin=0, vmax=np.nanmax(display))
     # plt.colorbar(terrain_img) considering having a universal colorbar that I add in main.
