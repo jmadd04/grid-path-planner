@@ -1,5 +1,5 @@
 DIRECTIONS = [(1, 0), (-1, 0), (0, 1), (0, -1)]   # (change in row, change in column)
-WALL = 1
+WALL = None
 
 
 def in_bounds(grid, cell):

@@ -1,14 +1,14 @@
 def custom_grid():
-    r0 = [0, 0, 1, 0, 0, 1, 1, 1, 1, 1]
-    r1 = [1, 0, 0, 0, 1, 1, 1, 1, 1, 1]
-    r2 = [1, 0, 1, 1, 0, 1, 1, 1, 1, 1]
-    r3 = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-    r4 = [1, 1, 1, 1, 1, 1, 0, 1, 1, 0]
-    r5 = [1, 1, 1, 1, 1, 1, 0, 1, 1, 0]
-    r6 = [1, 1, 1, 0, 0, 0, 0, 0, 0, 0]
-    r7 = [1, 1, 1, 0, 1, 1, 0, 1, 1, 1]
-    r8 = [1, 1, 1, 0, 1, 1, 0, 1, 1, 1]
-    r9 = [1, 1, 1, 0, 0, 0, 0, 1, 1, 1]
+    r0 = [1, 1, None, 1, 1, None, None, None, None, None]
+    r1 = [None, 1, 1, 1, None, None, None, None, None, None]
+    r2 = [None, 1, None, None, 1, None, None, None, None, None]
+    r3 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    r4 = [None, None, None, None, None, None, 5, None, None, 1]
+    r5 = [None, None, None, None, None, None, 5, None, None, 1]
+    r6 = [None, None, None, 1, 1, 1, 1, 1, 1, 1]
+    r7 = [None, None, None, 1, None, None, 1, None, None, None]
+    r8 = [None, None, None, 1, None, None, 1, None, None, None]
+    r9 = [None, None, None, 1, 1, 1, 1, None, None, None]
 
     start = (0, 0)      # y (row), x (col)
     goal = (9, 6)       # y (row), x (col)

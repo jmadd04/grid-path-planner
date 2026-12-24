@@ -1,6 +1,6 @@
 from collections import deque
 
-from grid_module import in_bounds, is_walkable, neighbors, validation
+from grid_module import in_bounds, is_walkable, neighbors, validate_endpoints
 
 
 def bfs(grid, start, goal):
@@ -20,17 +20,17 @@ def bfs(grid, start, goal):
         for neighbor in n:                      # for every (valid) neighbor of the current cell
             if neighbor == goal:                # if the neighbor is the goal we can return early
                 parent[neighbor] = curr
-                return path_len(parent, start, goal)
+                return path_len(grid, parent, start, goal)
             if neighbor not in parent:         # only add neighbors that arent visited
                 parent[neighbor] = curr
                 q.append(neighbor)
 
     return -1         # if we break out of the loop that means goal was never reached, and we can return -1 because there is no path
 
-def path_len(parent_dict, start, goal):
+def path_len(grid, parent_dict, start, goal):
     curr = goal
     path = 0
     while (curr != start):
         curr = parent_dict[curr]
-        path += 1
+        path += grid[curr[0]][curr[1]]
     return path
