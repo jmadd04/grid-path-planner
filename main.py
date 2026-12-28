@@ -1,4 +1,4 @@
-import grid_module
+import map_module
 import maps
 import matplotlib.pyplot as plt
 import plotting
