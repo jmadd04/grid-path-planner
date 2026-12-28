@@ -4,4 +4,4 @@ This project was inspired after I had a warehouse robot project that needed to t
 the robot used a right hand following method, this didnt find the shortest path and I felt the project was a little incomplete.
 This project is just me exploring and implementing some path finding algorithms.
 
-IN PROGRESS - 12/26
+IN PROGRESS - 12/28
