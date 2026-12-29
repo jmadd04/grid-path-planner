@@ -4,4 +4,8 @@ This project was inspired after I had a warehouse robot project that needed to t
 the robot used a right-hand wall-following method, this didn't find the shortest path and I felt the project was a little incomplete.
 This project is just me exploring and implementing some path finding algorithms.
 
-IN PROGRESS - 12/28
+Breadth First Search (BFS) - In Progress
+Dijkstras                  - Not Started
+A*                         - Not Started
+
+IN PROGRESS - 12/29
